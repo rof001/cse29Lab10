@@ -1,1 +1,5 @@
-I love cse29!
+3 Foods I like:
+
+- Steak
+- Burger
+- Pasta
