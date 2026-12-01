@@ -1,5 +1,7 @@
-3 Foods I like:
+# Random stuff about Renel
 
-- Steak
-- Burger
-- Pasta
+## Contains: 
+* Favorite Boxers
+* Favorite Movies
+* Favorite Food
+  
